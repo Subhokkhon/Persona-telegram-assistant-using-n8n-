@@ -1,4 +1,4 @@
-# Persona-telegram-assistant-using-n8n-
+# Personal-telegram-assistant-using-n8n
 🤖 Personal Assistant using Telegram
 
 A fully automated, AI-powered personal assistant built on n8n that integrates Telegram, OpenAI GPT-4.1-mini, and Google Gemini (PaLM) APIs to deliver seamless conversational and voice-based interactions.
